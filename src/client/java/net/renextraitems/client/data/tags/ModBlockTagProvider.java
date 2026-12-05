@@ -3,6 +3,8 @@ package net.renextraitems.client.data.tags;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.tags.BlockTags;
+import net.renextraitems.block.ModBlockItemIds;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -13,6 +15,15 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
-
+        builder(BlockTags.MINEABLE_WITH_PICKAXE)
+                .add(
+                        ModBlockItemIds.PLATINUM_ORE,
+                        ModBlockItemIds.DEEPSLATE_PLATINUM_ORE
+                );
+        builder(BlockTags.NEEDS_IRON_TOOL)
+                .add(
+                        ModBlockItemIds.PLATINUM_ORE,
+                        ModBlockItemIds.DEEPSLATE_PLATINUM_ORE
+                );
     }
 }

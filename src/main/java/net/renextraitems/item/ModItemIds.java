@@ -11,6 +11,8 @@ import net.renextraitems.RenExtraItems;
 
 public class ModItemIds {
 
+    public static final ResourceKey<Item> RAW_PLATINUM = create("raw_platinum");
+
     private static ResourceKey<Item> create(final String name) {
         return ResourceKey.create(Registries.ITEM, RenExtraItems.id(name));
     }
