@@ -36,6 +36,12 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 this.nineBlockStorageRecipesWithCustomPacking(
                         RecipeCategory.MISC, ModItems.PLATINUM_NUGGET, RecipeCategory.MISC, ModItems.PLATINUM_INGOT, "platinum_ingot_from_nuggets", "platinum_ingot"
                 );
+                this.nineBlockStorageRecipesWithCustomPacking(
+                        RecipeCategory.MISC, ModItems.PLATINUM_INGOT, RecipeCategory.MISC, ModItems.PLATINUM_BLOCK, "platinum_block_from_ingots", "platinum_block"
+                );
+                this.nineBlockStorageRecipesWithCustomPacking(
+                        RecipeCategory.MISC, ModItems.RAW_PLATINUM, RecipeCategory.MISC, ModItems.RAW_PLATINUM_BLOCK, "raw_platinum_block_from_raw_platinum", "raw_platinum_block"
+                );
                 this.shaped(RecipeCategory.MISC, ModItems.PLATINUM_ROD, 1)
                         .define('N', ModItems.PLATINUM_NUGGET)
                         .pattern("N")

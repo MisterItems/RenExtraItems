@@ -12,6 +12,6 @@ public class ModFeatures {
     }
 
     public static void bootstrap(final BootstrapContext<Feature> context) {
-
+        ModOreFeatures.bootstrap(context);
     }
 }

@@ -21,6 +21,19 @@ public class ModBlocks {
             p -> new DropExperienceBlock(ConstantInt.of(0), p),
             BlockBehaviour.Properties.ofLegacyCopy(PLATINUM_ORE).mapColor(MapColor.DEEPSLATE).strength(5F, 3.0F).sound(BlockSoundSets.DEEPSLATE)
     );
+    public static final Block PLATINUM_BLOCK = register(
+            ModBlockItemIds.PLATINUM_BLOCK,
+            BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.METAL)
+                    .instrument(NoteBlockInstrument.IRON_XYLOPHONE)
+                    .requiresCorrectToolForDrops()
+                    .strength(5.5F, 6.0F)
+                    .sound(BlockSoundSets.IRON)
+    );
+    public static final Block RAW_PLATINUM_BLOCK = register(
+            ModBlockItemIds.RAW_PLATINUM_BLOCK,
+            BlockBehaviour.Properties.of().mapColor(MapColor.RAW_IRON).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(5.5F, 6.0F)
+    );
 
     public static void init() {
     }

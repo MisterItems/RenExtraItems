@@ -11,6 +11,8 @@ public class ModItems {
 
     public static final Item PLATINUM_ORE = registerBlock(ModBlockItemIds.PLATINUM_ORE, ModBlocks.PLATINUM_ORE);
     public static final Item DEEPSLATE_PLATINUM_ORE = registerBlock(ModBlockItemIds.DEEPSLATE_PLATINUM_ORE, ModBlocks.DEEPSLATE_PLATINUM_ORE);
+    public static final Item PLATINUM_BLOCK = registerBlock(ModBlockItemIds.PLATINUM_BLOCK, ModBlocks.PLATINUM_BLOCK);
+    public static final Item RAW_PLATINUM_BLOCK = registerBlock(ModBlockItemIds.RAW_PLATINUM_BLOCK, ModBlocks.RAW_PLATINUM_BLOCK);
 
     public static final Item RAW_PLATINUM = registerItem(ModItemIds.RAW_PLATINUM);
     public static final Item PLATINUM_INGOT = registerItem(ModItemIds.PLATINUM_INGOT);

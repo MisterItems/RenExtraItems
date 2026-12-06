@@ -29,3 +29,6 @@ accessible method net/minecraft/world/level/block/entity/BlockEntityTypes regist
 accessible field net/minecraft/client/data/models/EquipmentAssetProvider pathProvider Lnet/minecraft/data/PackOutput$PathProvider;
 accessible method net/minecraft/world/level/block/Blocks register (Lnet/minecraft/references/BlockItemId;Ljava/util/function/Function;Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/Block;
 accessible method net/minecraft/world/level/block/Blocks register (Lnet/minecraft/references/BlockItemId;Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;)Lnet/minecraft/world/level/block/Block;
+accessible method net/minecraft/data/worldgen/features/OreFeatures oreTargetList (Lnet/minecraft/world/level/block/Block;Lnet/minecraft/world/level/block/Block;)Ljava/util/List;
+accessible method net/minecraft/data/worldgen/placement/OrePlacements orePlacement (Lnet/minecraft/world/level/levelgen/placement/PlacementModifier;Lnet/minecraft/world/level/levelgen/placement/PlacementModifier;)Ljava/util/List;
+accessible method net/minecraft/data/worldgen/placement/OrePlacements commonOrePlacement (ILnet/minecraft/world/level/levelgen/placement/PlacementModifier;)Ljava/util/List;

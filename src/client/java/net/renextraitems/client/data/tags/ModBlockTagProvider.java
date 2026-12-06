@@ -18,12 +18,16 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
         builder(BlockTags.MINEABLE_WITH_PICKAXE)
                 .add(
                         ModBlockItemIds.PLATINUM_ORE,
-                        ModBlockItemIds.DEEPSLATE_PLATINUM_ORE
+                        ModBlockItemIds.DEEPSLATE_PLATINUM_ORE,
+                        ModBlockItemIds.PLATINUM_BLOCK,
+                        ModBlockItemIds.RAW_PLATINUM_BLOCK
                 );
         builder(BlockTags.NEEDS_IRON_TOOL)
                 .add(
                         ModBlockItemIds.PLATINUM_ORE,
-                        ModBlockItemIds.DEEPSLATE_PLATINUM_ORE
+                        ModBlockItemIds.DEEPSLATE_PLATINUM_ORE,
+                        ModBlockItemIds.PLATINUM_BLOCK,
+                        ModBlockItemIds.RAW_PLATINUM_BLOCK
                 );
     }
 }

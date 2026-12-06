@@ -17,5 +17,7 @@ public class ModBlockLootProvider extends FabricBlockLootSubProvider {
     public void generate() {
         this.add(ModBlocks.PLATINUM_ORE, block -> this.createOreDrop(block, ModItems.RAW_PLATINUM));
         this.add(ModBlocks.DEEPSLATE_PLATINUM_ORE, block -> this.createOreDrop(block, ModItems.RAW_PLATINUM));
+        this.dropSelf(ModBlocks.PLATINUM_BLOCK);
+        this.dropSelf(ModBlocks.RAW_PLATINUM_BLOCK);
     }
 }

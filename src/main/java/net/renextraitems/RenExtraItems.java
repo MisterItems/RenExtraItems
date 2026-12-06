@@ -1,12 +1,17 @@
 package net.renextraitems;
 
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
+import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
 import net.minecraft.resources.Identifier;
+import net.minecraft.world.level.levelgen.GenerationStep;
 import net.renextraitems.block.ModBlocks;
 import net.renextraitems.block.entity.ModBlockEntities;
 import net.renextraitems.entity.ModEntities;
+import net.renextraitems.item.ModCreativeModeTabs;
 import net.renextraitems.item.ModItems;
 import net.renextraitems.worldgen.ModFeatureTypes;
+import net.renextraitems.worldgen.ModOrePlacements;
 
 public class RenExtraItems implements ModInitializer {
     public static final String MOD_ID = "renextraitems";
@@ -18,6 +23,14 @@ public class RenExtraItems implements ModInitializer {
         ModItems.init();
         ModEntities.init();
         ModFeatureTypes.initAndRegister();
+        ModCreativeModeTabs.init();
+
+        BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(),
+                GenerationStep.Decoration.UNDERGROUND_ORES,
+                ModOrePlacements.ORE_PLATINUM_MIDDLE);
+        BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(),
+                GenerationStep.Decoration.UNDERGROUND_ORES,
+                ModOrePlacements.ORE_PLATINUM_SMALL);
     }
 
     public static Identifier id(String path) {

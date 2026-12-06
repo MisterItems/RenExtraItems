@@ -16,5 +16,6 @@ public class ModPlacements {
     public static void bootstrap(final BootstrapContext<PlacedFeature> context) {
         HolderGetter<Feature> configuredFeatures = context.lookup(Registries.FEATURE);
 
+        ModOrePlacements.bootstrap(context);
     }
 }

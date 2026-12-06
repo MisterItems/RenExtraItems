@@ -17,6 +17,8 @@ public class ModModelProvider extends FabricModelProvider {
     public void generateBlockStateModels(BlockModelGenerators generator) {
         generator.createTrivialCube(ModBlocks.PLATINUM_ORE);
         generator.createTrivialCube(ModBlocks.DEEPSLATE_PLATINUM_ORE);
+        generator.createTrivialCube(ModBlocks.PLATINUM_BLOCK);
+        generator.createTrivialCube(ModBlocks.RAW_PLATINUM_BLOCK);
     }
 
     @Override
