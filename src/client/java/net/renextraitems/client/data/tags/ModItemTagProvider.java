@@ -18,12 +18,7 @@ public class ModItemTagProvider extends FabricTagsProvider.ItemTagsProvider {
     protected void addTags(HolderLookup.Provider provider) {
         builder(ModItemTags.PLATINUM_TOOL_MATERIALS)
                 .add(
-                        ModItemIds.PLATINUM_SWORD,
-                        ModItemIds.PLATINUM_SHOVEL,
-                        ModItemIds.PLATINUM_PICKAXE,
-                        ModItemIds.PLATINUM_AXE,
-                        ModItemIds.PLATINUM_HOE,
-                        ModItemIds.PLATINUM_SPEAR
+                        ModItemIds.PLATINUM_INGOT
                 );
         builder(ItemTags.CLUSTER_MAX_HARVESTABLES)
                 .add(
@@ -31,7 +26,15 @@ public class ModItemTagProvider extends FabricTagsProvider.ItemTagsProvider {
                 );
         builder(ItemTags.SWORDS)
                 .add(
-                        ModItemIds.PLATINUM_SWORD
+                        ModItemIds.PLATINUM_SWORD,
+                        ModItemIds.WOODEN_SHIV,
+                        ModItemIds.STONE_SHIV,
+                        ModItemIds.COPPER_SHIV,
+                        ModItemIds.IRON_SHIV,
+                        ModItemIds.GOLDEN_SHIV,
+                        ModItemIds.PLATINUM_SHIV,
+                        ModItemIds.DIAMOND_SHIV,
+                        ModItemIds.NETHERITE_SHIV
                 );
         builder(ItemTags.SHOVELS)
                 .add(

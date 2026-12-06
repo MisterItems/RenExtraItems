@@ -8,6 +8,7 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.item.crafting.Recipe;
@@ -51,7 +52,62 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                         .save(this.output);
 
                 platinumToolRecipes();
+                shivRecipes();
 
+
+            }
+
+            private void shivRecipes() {
+                this.shaped(RecipeCategory.COMBAT, ModItems.WOODEN_SHIV, 1)
+                        .define('I', ItemTags.PLANKS)
+                        .define('S', Items.STICK)
+                        .pattern(" I")
+                        .pattern("S ")
+                        .unlockedBy("has_plank_ingot", this.has(ItemTags.PLANKS))
+                        .save(this.output);
+                this.shaped(RecipeCategory.COMBAT, ModItems.STONE_SHIV, 1)
+                        .define('I', ItemTags.STONE_TOOL_MATERIALS)
+                        .define('S', Items.STICK)
+                        .pattern(" I")
+                        .pattern("S ")
+                        .unlockedBy("has_stone_ingot", this.has(ItemTags.STONE_TOOL_MATERIALS))
+                        .save(this.output);
+                this.shaped(RecipeCategory.COMBAT, ModItems.COPPER_SHIV, 1)
+                        .define('I', ItemTags.COPPER_TOOL_MATERIALS)
+                        .define('S', Items.STICK)
+                        .pattern(" I")
+                        .pattern("S ")
+                        .unlockedBy("has_copper_ingot", this.has(ItemTags.COPPER_TOOL_MATERIALS))
+                        .save(this.output);
+                this.shaped(RecipeCategory.COMBAT, ModItems.IRON_SHIV, 1)
+                        .define('I', ItemTags.IRON_TOOL_MATERIALS)
+                        .define('S', Items.STICK)
+                        .pattern(" I")
+                        .pattern("S ")
+                        .unlockedBy("has_iron_ingot", this.has(ItemTags.IRON_TOOL_MATERIALS))
+                        .save(this.output);
+                this.shaped(RecipeCategory.COMBAT, ModItems.GOLDEN_SHIV, 1)
+                        .define('I', ItemTags.GOLD_TOOL_MATERIALS)
+                        .define('S', Items.STICK)
+                        .pattern(" I")
+                        .pattern("S ")
+                        .unlockedBy("has_gold_ingot", this.has(ItemTags.GOLD_TOOL_MATERIALS))
+                        .save(this.output);
+                this.shaped(RecipeCategory.COMBAT, ModItems.PLATINUM_SHIV, 1)
+                        .define('I', ModItems.PLATINUM_INGOT)
+                        .define('S', Items.STICK)
+                        .pattern(" I")
+                        .pattern("S ")
+                        .unlockedBy("has_platinum_ingot", this.has(ModItems.PLATINUM_INGOT))
+                        .save(this.output);
+                this.shaped(RecipeCategory.COMBAT, ModItems.DIAMOND_SHIV, 1)
+                        .define('I', ItemTags.DIAMOND_TOOL_MATERIALS)
+                        .define('S', Items.STICK)
+                        .pattern(" I")
+                        .pattern("S ")
+                        .unlockedBy("has_diamond_ingot", this.has(ItemTags.DIAMOND_TOOL_MATERIALS))
+                        .save(this.output);
+                this.netheriteSmithing(ModItems.DIAMOND_SHIV, RecipeCategory.COMBAT, ModItems.NETHERITE_SHIV);
             }
 
             private void platinumToolRecipes() {

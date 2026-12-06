@@ -37,5 +37,14 @@ public class ModLanguageProvider extends FabricLanguageProvider {
         builder.add(ModItems.PLATINUM_AXE, "Platinum Axe");
         builder.add(ModItems.PLATINUM_HOE, "Platinum Hoe");
         builder.add(ModItems.PLATINUM_SPEAR, "Platinum Spear");
+
+        builder.add(ModItems.WOODEN_SHIV, "Wooden Shiv");
+        builder.add(ModItems.STONE_SHIV, "Stone Shiv");
+        builder.add(ModItems.COPPER_SHIV, "Copper Shiv");
+        builder.add(ModItems.IRON_SHIV, "Iron Shiv");
+        builder.add(ModItems.GOLDEN_SHIV, "Golden Shiv");
+        builder.add(ModItems.PLATINUM_SHIV, "Platinum Shiv");
+        builder.add(ModItems.DIAMOND_SHIV, "Diamond Shiv");
+        builder.add(ModItems.NETHERITE_SHIV, "Netherite Shiv");
     }
 }

@@ -1,6 +1,7 @@
 package net.renextraitems.item;
 
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ToolMaterial;
 import net.renextraitems.block.ModBlockItemIds;
 import net.renextraitems.block.ModBlocks;
 
@@ -26,6 +27,16 @@ public class ModItems {
     public static final Item PLATINUM_SPEAR = registerItem(
             ModItemIds.PLATINUM_SPEAR, new Item.Properties().spear(ModToolMaterials.PLATINUM, 1.0F, 1.025F, 0.55F, 2.75F, 10.5F, 6.6F, 5.1F, 11.0F, 4.6F)
     );
+
+    public static final Item WOODEN_SHIV = registerItem(ModItemIds.WOODEN_SHIV, new Item.Properties().sword(ToolMaterial.WOOD, 1.5F, -1.8F));
+    public static final Item STONE_SHIV = registerItem(ModItemIds.STONE_SHIV, new Item.Properties().sword(ToolMaterial.STONE, 1.5F, -1.8F));
+    public static final Item COPPER_SHIV = registerItem(ModItemIds.COPPER_SHIV, new Item.Properties().sword(ToolMaterial.COPPER, 1.5F, -1.8F));
+    public static final Item IRON_SHIV = registerItem(ModItemIds.IRON_SHIV, new Item.Properties().sword(ToolMaterial.IRON, 1.5F, -1.8F));
+    public static final Item GOLDEN_SHIV = registerItem(ModItemIds.GOLDEN_SHIV, new Item.Properties().sword(ToolMaterial.GOLD, 1.5F, -1.8F));
+    public static final Item PLATINUM_SHIV = registerItem(ModItemIds.PLATINUM_SHIV, new Item.Properties().sword(ModToolMaterials.PLATINUM, 1.5F, -1.8F));
+    public static final Item DIAMOND_SHIV = registerItem(ModItemIds.DIAMOND_SHIV, new Item.Properties().sword(ToolMaterial.DIAMOND, 1.5F, -1.8F));
+    public static final Item NETHERITE_SHIV = registerItem(ModItemIds.NETHERITE_SHIV, new Item.Properties().sword(ToolMaterial.NETHERITE, 1.5F, -1.8F));
+
 
     public static void init() {
     }

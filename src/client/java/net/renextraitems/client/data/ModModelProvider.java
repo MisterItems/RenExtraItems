@@ -33,5 +33,14 @@ public class ModModelProvider extends FabricModelProvider {
         generator.generateFlatItem(ModItems.PLATINUM_PICKAXE, ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(ModItems.PLATINUM_HOE, ModelTemplates.FLAT_ITEM);
         generator.generateSpear(ModItems.PLATINUM_SPEAR);
+
+        generator.generateFlatItem(ModItems.WOODEN_SHIV, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.STONE_SHIV, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.COPPER_SHIV, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.IRON_SHIV, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.GOLDEN_SHIV, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.PLATINUM_SHIV, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.DIAMOND_SHIV, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.NETHERITE_SHIV, ModelTemplates.FLAT_ITEM);
     }
 }

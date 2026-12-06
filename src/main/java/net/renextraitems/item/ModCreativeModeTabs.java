@@ -30,6 +30,15 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.PLATINUM_SHOVEL);
                         output.accept(ModItems.PLATINUM_HOE);
                         output.accept(ModItems.PLATINUM_SPEAR);
+
+                        output.accept(ModItems.WOODEN_SHIV);
+                        output.accept(ModItems.STONE_SHIV);
+                        output.accept(ModItems.COPPER_SHIV);
+                        output.accept(ModItems.IRON_SHIV);
+                        output.accept(ModItems.GOLDEN_SHIV);
+                        output.accept(ModItems.PLATINUM_SHIV);
+                        output.accept(ModItems.DIAMOND_SHIV);
+                        output.accept(ModItems.NETHERITE_SHIV);
                     })
                     .build()
 

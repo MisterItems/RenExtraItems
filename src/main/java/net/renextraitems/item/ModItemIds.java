@@ -22,6 +22,15 @@ public class ModItemIds {
     public static final ResourceKey<Item> PLATINUM_HOE = create("platinum_hoe");
     public static final ResourceKey<Item> PLATINUM_SPEAR = create("platinum_spear");
 
+    public static final ResourceKey<Item> WOODEN_SHIV = create("wooden_shiv");
+    public static final ResourceKey<Item> STONE_SHIV = create("stone_shiv");
+    public static final ResourceKey<Item> COPPER_SHIV = create("copper_shiv");
+    public static final ResourceKey<Item> GOLDEN_SHIV = create("golden_shiv");
+    public static final ResourceKey<Item> IRON_SHIV = create("iron_shiv");
+    public static final ResourceKey<Item> PLATINUM_SHIV = create("platinum_shiv");
+    public static final ResourceKey<Item> DIAMOND_SHIV = create("diamond_shiv");
+    public static final ResourceKey<Item> NETHERITE_SHIV = create("netherite_shiv");
+
 
     private static ResourceKey<Item> create(final String name) {
         return ResourceKey.create(Registries.ITEM, RenExtraItems.id(name));
