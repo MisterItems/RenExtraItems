@@ -23,5 +23,14 @@ public class ModLanguageProvider extends FabricLanguageProvider {
         builder.add(ModBlocks.DEEPSLATE_PLATINUM_ORE, "Deepslate Platinum Ore");
 
         builder.add(ModItems.RAW_PLATINUM, "Raw Platinum");
+        builder.add(ModItems.PLATINUM_INGOT, "Platinum Ingot");
+        builder.add(ModItems.PLATINUM_NUGGET, "Platinum Nugget");
+        builder.add(ModItems.PLATINUM_ROD, "Platinum Rod");
+        builder.add(ModItems.PLATINUM_SWORD, "Platinum Sword");
+        builder.add(ModItems.PLATINUM_SHOVEL, "Platinum Shovel");
+        builder.add(ModItems.PLATINUM_PICKAXE, "Platinum Pickaxe");
+        builder.add(ModItems.PLATINUM_AXE, "Platinum Axe");
+        builder.add(ModItems.PLATINUM_HOE, "Platinum Hoe");
+        builder.add(ModItems.PLATINUM_SPEAR, "Platinum Spear");
     }
 }

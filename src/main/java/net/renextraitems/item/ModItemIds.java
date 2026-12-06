@@ -12,6 +12,16 @@ import net.renextraitems.RenExtraItems;
 public class ModItemIds {
 
     public static final ResourceKey<Item> RAW_PLATINUM = create("raw_platinum");
+    public static final ResourceKey<Item> PLATINUM_INGOT = create("platinum_ingot");
+    public static final ResourceKey<Item> PLATINUM_NUGGET = create("platinum_nugget");
+    public static final ResourceKey<Item> PLATINUM_ROD = create("platinum_rod");
+    public static final ResourceKey<Item> PLATINUM_SWORD = create("platinum_sword");
+    public static final ResourceKey<Item> PLATINUM_SHOVEL = create("platinum_shovel");
+    public static final ResourceKey<Item> PLATINUM_PICKAXE = create("platinum_pickaxe");
+    public static final ResourceKey<Item> PLATINUM_AXE = create("platinum_axe");
+    public static final ResourceKey<Item> PLATINUM_HOE = create("platinum_hoe");
+    public static final ResourceKey<Item> PLATINUM_SPEAR = create("platinum_spear");
+
 
     private static ResourceKey<Item> create(final String name) {
         return ResourceKey.create(Registries.ITEM, RenExtraItems.id(name));

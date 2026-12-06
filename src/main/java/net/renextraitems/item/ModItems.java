@@ -13,6 +13,17 @@ public class ModItems {
     public static final Item DEEPSLATE_PLATINUM_ORE = registerBlock(ModBlockItemIds.DEEPSLATE_PLATINUM_ORE, ModBlocks.DEEPSLATE_PLATINUM_ORE);
 
     public static final Item RAW_PLATINUM = registerItem(ModItemIds.RAW_PLATINUM);
+    public static final Item PLATINUM_INGOT = registerItem(ModItemIds.PLATINUM_INGOT);
+    public static final Item PLATINUM_NUGGET = registerItem(ModItemIds.PLATINUM_NUGGET);
+    public static final Item PLATINUM_ROD = registerItem(ModItemIds.PLATINUM_ROD);
+    public static final Item PLATINUM_SWORD = registerItem(ModItemIds.PLATINUM_SWORD, new Item.Properties().sword(ModToolMaterials.PLATINUM, 3.0F, -2.4F));
+    public static final Item PLATINUM_SHOVEL = registerItem(ModItemIds.PLATINUM_SHOVEL, new Item.Properties().shovel(ModToolMaterials.PLATINUM, 1.5F, -3.0F));
+    public static final Item PLATINUM_PICKAXE = registerItem(ModItemIds.PLATINUM_PICKAXE, new Item.Properties().pickaxe(ModToolMaterials.PLATINUM, 1.0F, -2.8F));
+    public static final Item PLATINUM_AXE = registerItem(ModItemIds.PLATINUM_AXE, new Item.Properties().axe(ModToolMaterials.PLATINUM, 6.0F, -3.1F));
+    public static final Item PLATINUM_HOE = registerItem(ModItemIds.PLATINUM_HOE, new Item.Properties().hoe(ModToolMaterials.PLATINUM, -2.0F, -1.0F));
+    public static final Item PLATINUM_SPEAR = registerItem(
+            ModItemIds.PLATINUM_SPEAR, new Item.Properties().spear(ModToolMaterials.PLATINUM, 1.0F, 1.025F, 0.55F, 2.75F, 10.5F, 6.6F, 5.1F, 11.0F, 4.6F)
+    );
 
     public static void init() {
     }

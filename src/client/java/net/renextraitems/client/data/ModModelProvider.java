@@ -22,5 +22,14 @@ public class ModModelProvider extends FabricModelProvider {
     @Override
     public void generateItemModels(ItemModelGenerators generator) {
         generator.generateFlatItem(ModItems.RAW_PLATINUM, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.PLATINUM_INGOT, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.PLATINUM_NUGGET, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.PLATINUM_ROD, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.PLATINUM_SWORD, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.PLATINUM_SHOVEL, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.PLATINUM_AXE, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.PLATINUM_PICKAXE, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.PLATINUM_HOE, ModelTemplates.FLAT_ITEM);
+        generator.generateSpear(ModItems.PLATINUM_SPEAR);
     }
 }

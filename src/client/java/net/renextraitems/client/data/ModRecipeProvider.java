@@ -1,12 +1,18 @@
 package net.renextraitems.client.data;
 
+import com.google.common.collect.ImmutableList;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.advancements.Advancement;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.worldgen.BootstrapContext;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.item.crafting.Recipe;
+import net.minecraft.world.level.ItemLike;
+import net.renextraitems.item.ModItems;
 import org.jspecify.annotations.NonNull;
 
 import java.util.concurrent.CompletableFuture;
@@ -16,12 +22,81 @@ public class ModRecipeProvider extends FabricRecipeProvider {
         super(output, registriesFuture);
     }
 
+
+    private static final ImmutableList<ItemLike> PLATINUM_SMELTABLES = ImmutableList.of(ModItems.PLATINUM_ORE, ModItems.DEEPSLATE_PLATINUM_ORE, ModItems.RAW_PLATINUM);
+
     @Override
     protected @NonNull RecipeProvider createRecipeProvider(HolderLookup.@NonNull Provider registries, @NonNull BootstrapContext<Recipe<?>> recipes, @NonNull BootstrapContext<Advancement> advancements) {
         return new RecipeProvider(recipes, advancements) {
             @Override
             public void buildRecipes() {
+                this.oreSmelting(PLATINUM_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.PLATINUM_INGOT, 0.7F, 200, "platinum_ingot");
+                this.oreBlasting(PLATINUM_SMELTABLES, RecipeCategory.MISC, CookingBookCategory.MISC, ModItems.PLATINUM_INGOT, 0.7F, 200, "platinum_ingot");
 
+                this.nineBlockStorageRecipesWithCustomPacking(
+                        RecipeCategory.MISC, ModItems.PLATINUM_NUGGET, RecipeCategory.MISC, ModItems.PLATINUM_INGOT, "platinum_ingot_from_nuggets", "platinum_ingot"
+                );
+                this.shaped(RecipeCategory.MISC, ModItems.PLATINUM_ROD, 1)
+                        .define('N', ModItems.PLATINUM_NUGGET)
+                        .pattern("N")
+                        .pattern("N")
+                        .pattern("N")
+                        .unlockedBy("has_platinum_ingot", this.has(ModItems.PLATINUM_INGOT))
+                        .save(this.output);
+
+                platinumToolRecipes();
+
+            }
+
+            private void platinumToolRecipes() {
+                this.shaped(RecipeCategory.MISC, ModItems.PLATINUM_SWORD, 1)
+                        .define('I', ModItems.PLATINUM_INGOT)
+                        .define('S', Items.STICK)
+                        .pattern("I")
+                        .pattern("I")
+                        .pattern("S")
+                        .unlockedBy("has_platinum_ingot", this.has(ModItems.PLATINUM_INGOT))
+                        .save(this.output);
+                this.shaped(RecipeCategory.MISC, ModItems.PLATINUM_SHOVEL, 1)
+                        .define('I', ModItems.PLATINUM_INGOT)
+                        .define('S', Items.STICK)
+                        .pattern("I")
+                        .pattern("S")
+                        .pattern("S")
+                        .unlockedBy("has_platinum_ingot", this.has(ModItems.PLATINUM_INGOT))
+                        .save(this.output);
+                this.shaped(RecipeCategory.MISC, ModItems.PLATINUM_PICKAXE, 1)
+                        .define('I', ModItems.PLATINUM_INGOT)
+                        .define('S', Items.STICK)
+                        .pattern("III")
+                        .pattern(" S ")
+                        .pattern(" S ")
+                        .unlockedBy("has_platinum_ingot", this.has(ModItems.PLATINUM_INGOT))
+                        .save(this.output);
+                this.shaped(RecipeCategory.MISC, ModItems.PLATINUM_AXE, 1)
+                        .define('I', ModItems.PLATINUM_INGOT)
+                        .define('S', Items.STICK)
+                        .pattern("II")
+                        .pattern("SI")
+                        .pattern("S ")
+                        .unlockedBy("has_platinum_ingot", this.has(ModItems.PLATINUM_INGOT))
+                        .save(this.output);
+                this.shaped(RecipeCategory.MISC, ModItems.PLATINUM_HOE, 1)
+                        .define('I', ModItems.PLATINUM_INGOT)
+                        .define('S', Items.STICK)
+                        .pattern("II")
+                        .pattern("S ")
+                        .pattern("S ")
+                        .unlockedBy("has_platinum_ingot", this.has(ModItems.PLATINUM_INGOT))
+                        .save(this.output);
+                this.shaped(RecipeCategory.MISC, ModItems.PLATINUM_SPEAR, 1)
+                        .define('I', ModItems.PLATINUM_INGOT)
+                        .define('S', Items.STICK)
+                        .pattern("  I")
+                        .pattern(" S ")
+                        .pattern("S  ")
+                        .unlockedBy("has_platinum_ingot", this.has(ModItems.PLATINUM_INGOT))
+                        .save(this.output);
             }
         };
     }
