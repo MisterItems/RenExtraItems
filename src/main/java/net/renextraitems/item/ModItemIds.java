@@ -22,6 +22,14 @@ public class ModItemIds {
     public static final ResourceKey<Item> PLATINUM_HOE = create("platinum_hoe");
     public static final ResourceKey<Item> PLATINUM_SPEAR = create("platinum_spear");
 
+    public static final ResourceKey<Item> RAW_TIN = create("raw_tin");
+    public static final ResourceKey<Item> TIN_INGOT = create("tin_ingot");
+    public static final ResourceKey<Item> TIN_NUGGET = create("tin_nugget");
+
+    public static final ResourceKey<Item> RAW_TITANIUM = create("raw_titanium");
+    public static final ResourceKey<Item> TITANIUM_INGOT = create("titanium_ingot");
+    public static final ResourceKey<Item> TITANIUM_NUGGET = create("titanium_nugget");
+
     public static final ResourceKey<Item> WOODEN_SHIV = create("wooden_shiv");
     public static final ResourceKey<Item> STONE_SHIV = create("stone_shiv");
     public static final ResourceKey<Item> COPPER_SHIV = create("copper_shiv");

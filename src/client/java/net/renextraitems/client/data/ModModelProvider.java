@@ -19,6 +19,16 @@ public class ModModelProvider extends FabricModelProvider {
         generator.createTrivialCube(ModBlocks.DEEPSLATE_PLATINUM_ORE);
         generator.createTrivialCube(ModBlocks.PLATINUM_BLOCK);
         generator.createTrivialCube(ModBlocks.RAW_PLATINUM_BLOCK);
+
+        generator.createTrivialCube(ModBlocks.TIN_ORE);
+        generator.createTrivialCube(ModBlocks.DEEPSLATE_TIN_ORE);
+        generator.createTrivialCube(ModBlocks.TIN_BLOCK);
+        generator.createTrivialCube(ModBlocks.RAW_TIN_BLOCK);
+
+        generator.createTrivialCube(ModBlocks.TITANIUM_ORE);
+        generator.createTrivialCube(ModBlocks.DEEPSLATE_TITANIUM_ORE);
+        generator.createTrivialCube(ModBlocks.TITANIUM_BLOCK);
+        generator.createTrivialCube(ModBlocks.RAW_TITANIUM_BLOCK);
     }
 
     @Override
@@ -33,6 +43,14 @@ public class ModModelProvider extends FabricModelProvider {
         generator.generateFlatItem(ModItems.PLATINUM_PICKAXE, ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(ModItems.PLATINUM_HOE, ModelTemplates.FLAT_ITEM);
         generator.generateSpear(ModItems.PLATINUM_SPEAR);
+
+        generator.generateFlatItem(ModItems.RAW_TIN, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.TIN_INGOT, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.TIN_NUGGET, ModelTemplates.FLAT_ITEM);
+
+        generator.generateFlatItem(ModItems.RAW_TITANIUM, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.TITANIUM_INGOT, ModelTemplates.FLAT_ITEM);
+        generator.generateFlatItem(ModItems.TITANIUM_NUGGET, ModelTemplates.FLAT_ITEM);
 
         generator.generateFlatItem(ModItems.WOODEN_SHIV, ModelTemplates.FLAT_ITEM);
         generator.generateFlatItem(ModItems.STONE_SHIV, ModelTemplates.FLAT_ITEM);

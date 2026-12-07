@@ -27,6 +27,16 @@ public class ModLanguageProvider extends FabricLanguageProvider {
         builder.add(ModBlocks.PLATINUM_BLOCK, "Platinum Block");
         builder.add(ModBlocks.RAW_PLATINUM_BLOCK, "Raw Platinum Block");
 
+        builder.add(ModBlocks.TIN_ORE, "Tin Ore");
+        builder.add(ModBlocks.DEEPSLATE_TIN_ORE, "Deepslate Tin Ore");
+        builder.add(ModBlocks.TIN_BLOCK, "Tin Block");
+        builder.add(ModBlocks.RAW_TIN_BLOCK, "Raw Tin Block");
+
+        builder.add(ModBlocks.TITANIUM_ORE, "Titanium Ore");
+        builder.add(ModBlocks.DEEPSLATE_TITANIUM_ORE, "Deepslate Titanium Ore");
+        builder.add(ModBlocks.TITANIUM_BLOCK, "Titanium Block");
+        builder.add(ModBlocks.RAW_TITANIUM_BLOCK, "Raw Titanium Block");
+
         builder.add(ModItems.RAW_PLATINUM, "Raw Platinum");
         builder.add(ModItems.PLATINUM_INGOT, "Platinum Ingot");
         builder.add(ModItems.PLATINUM_NUGGET, "Platinum Nugget");
@@ -37,6 +47,14 @@ public class ModLanguageProvider extends FabricLanguageProvider {
         builder.add(ModItems.PLATINUM_AXE, "Platinum Axe");
         builder.add(ModItems.PLATINUM_HOE, "Platinum Hoe");
         builder.add(ModItems.PLATINUM_SPEAR, "Platinum Spear");
+
+        builder.add(ModItems.RAW_TIN, "Raw Tin");
+        builder.add(ModItems.TIN_INGOT, "Tin Ingot");
+        builder.add(ModItems.TIN_NUGGET, "Tin Nugget");
+
+        builder.add(ModItems.RAW_TITANIUM, "Raw Titanium");
+        builder.add(ModItems.TITANIUM_INGOT, "Titanium Ingot");
+        builder.add(ModItems.TITANIUM_NUGGET, "Titanium Nugget");
 
         builder.add(ModItems.WOODEN_SHIV, "Wooden Shiv");
         builder.add(ModItems.STONE_SHIV, "Stone Shiv");

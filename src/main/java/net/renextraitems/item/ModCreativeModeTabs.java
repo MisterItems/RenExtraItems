@@ -19,10 +19,27 @@ public class ModCreativeModeTabs {
                     .displayItems((context, output) -> {
                         output.accept(ModItems.RAW_PLATINUM);
                         output.accept(ModItems.PLATINUM_INGOT);
+                        output.accept(ModItems.PLATINUM_NUGGET);
                         output.accept(ModItems.PLATINUM_ORE);
                         output.accept(ModItems.DEEPSLATE_PLATINUM_ORE);
                         output.accept(ModItems.RAW_PLATINUM_BLOCK);
                         output.accept(ModItems.PLATINUM_BLOCK);
+
+                        output.accept(ModItems.RAW_TIN);
+                        output.accept(ModItems.TIN_INGOT);
+                        output.accept(ModItems.TIN_NUGGET);
+                        output.accept(ModItems.TIN_ORE);
+                        output.accept(ModItems.DEEPSLATE_TIN_ORE);
+                        output.accept(ModItems.RAW_TIN_BLOCK);
+                        output.accept(ModItems.TIN_BLOCK);
+
+                        output.accept(ModItems.RAW_TITANIUM);
+                        output.accept(ModItems.TITANIUM_INGOT);
+                        output.accept(ModItems.TITANIUM_NUGGET);
+                        output.accept(ModItems.TITANIUM_ORE);
+                        output.accept(ModItems.DEEPSLATE_TITANIUM_ORE);
+                        output.accept(ModItems.RAW_TITANIUM_BLOCK);
+                        output.accept(ModItems.TITANIUM_BLOCK);
 
                         output.accept(ModItems.PLATINUM_SWORD);
                         output.accept(ModItems.PLATINUM_PICKAXE);

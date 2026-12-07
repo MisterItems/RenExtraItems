@@ -43,6 +43,28 @@ public class ModRecipeProvider extends FabricRecipeProvider {
                 this.nineBlockStorageRecipesWithCustomPacking(
                         RecipeCategory.MISC, ModItems.RAW_PLATINUM, RecipeCategory.MISC, ModItems.RAW_PLATINUM_BLOCK, "raw_platinum_block_from_raw_platinum", "raw_platinum_block"
                 );
+
+                this.nineBlockStorageRecipesWithCustomPacking(
+                        RecipeCategory.MISC, ModItems.TIN_NUGGET, RecipeCategory.MISC, ModItems.TIN_INGOT, "tin_ingot_from_nuggets", "tin_ingot"
+                );
+                this.nineBlockStorageRecipesWithCustomPacking(
+                        RecipeCategory.MISC, ModItems.TIN_INGOT, RecipeCategory.MISC, ModItems.TIN_BLOCK, "tin_block_from_ingots", "tin_block"
+                );
+                this.nineBlockStorageRecipesWithCustomPacking(
+                        RecipeCategory.MISC, ModItems.RAW_TIN, RecipeCategory.MISC, ModItems.RAW_TIN_BLOCK, "raw_tin_block_from_raw_tin", "raw_tin_block"
+                );
+
+                this.nineBlockStorageRecipesWithCustomPacking(
+                        RecipeCategory.MISC, ModItems.TITANIUM_NUGGET, RecipeCategory.MISC, ModItems.TITANIUM_INGOT, "titanium_ingot_from_nuggets", "titanium_ingot"
+                );
+                this.nineBlockStorageRecipesWithCustomPacking(
+                        RecipeCategory.MISC, ModItems.TITANIUM_INGOT, RecipeCategory.MISC, ModItems.TITANIUM_BLOCK, "titanium_block_from_ingots", "titanium_block"
+                );
+                this.nineBlockStorageRecipesWithCustomPacking(
+                        RecipeCategory.MISC, ModItems.RAW_TITANIUM, RecipeCategory.MISC, ModItems.RAW_TITANIUM_BLOCK, "raw_titanium_block_from_raw_titanium", "raw_titanium_block"
+                );
+
+
                 this.shaped(RecipeCategory.MISC, ModItems.PLATINUM_ROD, 1)
                         .define('N', ModItems.PLATINUM_NUGGET)
                         .pattern("N")

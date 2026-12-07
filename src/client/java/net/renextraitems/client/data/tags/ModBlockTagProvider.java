@@ -20,14 +20,34 @@ public class ModBlockTagProvider extends FabricTagsProvider.BlockTagsProvider {
                         ModBlockItemIds.PLATINUM_ORE,
                         ModBlockItemIds.DEEPSLATE_PLATINUM_ORE,
                         ModBlockItemIds.PLATINUM_BLOCK,
-                        ModBlockItemIds.RAW_PLATINUM_BLOCK
+                        ModBlockItemIds.RAW_PLATINUM_BLOCK,
+
+                        ModBlockItemIds.TIN_ORE,
+                        ModBlockItemIds.DEEPSLATE_TIN_ORE,
+                        ModBlockItemIds.TIN_BLOCK,
+                        ModBlockItemIds.RAW_TIN_BLOCK,
+
+                        ModBlockItemIds.TITANIUM_ORE,
+                        ModBlockItemIds.DEEPSLATE_TITANIUM_ORE,
+                        ModBlockItemIds.TITANIUM_BLOCK,
+                        ModBlockItemIds.RAW_TITANIUM_BLOCK
                 );
         builder(BlockTags.NEEDS_IRON_TOOL)
                 .add(
                         ModBlockItemIds.PLATINUM_ORE,
                         ModBlockItemIds.DEEPSLATE_PLATINUM_ORE,
                         ModBlockItemIds.PLATINUM_BLOCK,
-                        ModBlockItemIds.RAW_PLATINUM_BLOCK
+                        ModBlockItemIds.RAW_PLATINUM_BLOCK,
+
+                        ModBlockItemIds.TIN_ORE,
+                        ModBlockItemIds.DEEPSLATE_TIN_ORE,
+                        ModBlockItemIds.TIN_BLOCK,
+                        ModBlockItemIds.RAW_TIN_BLOCK,
+
+                        ModBlockItemIds.TITANIUM_ORE,
+                        ModBlockItemIds.DEEPSLATE_TITANIUM_ORE,
+                        ModBlockItemIds.TITANIUM_BLOCK,
+                        ModBlockItemIds.RAW_TITANIUM_BLOCK
                 );
     }
 }

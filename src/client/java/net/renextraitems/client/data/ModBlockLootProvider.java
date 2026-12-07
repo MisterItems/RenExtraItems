@@ -19,5 +19,15 @@ public class ModBlockLootProvider extends FabricBlockLootSubProvider {
         this.add(ModBlocks.DEEPSLATE_PLATINUM_ORE, block -> this.createOreDrop(block, ModItems.RAW_PLATINUM));
         this.dropSelf(ModBlocks.PLATINUM_BLOCK);
         this.dropSelf(ModBlocks.RAW_PLATINUM_BLOCK);
+
+        this.add(ModBlocks.TIN_ORE, block -> this.createOreDrop(block, ModItems.RAW_TIN));
+        this.add(ModBlocks.DEEPSLATE_TIN_ORE, block -> this.createOreDrop(block, ModItems.RAW_TIN));
+        this.dropSelf(ModBlocks.TIN_BLOCK);
+        this.dropSelf(ModBlocks.RAW_TIN_BLOCK);
+
+        this.add(ModBlocks.TITANIUM_ORE, block -> this.createOreDrop(block, ModItems.RAW_TITANIUM));
+        this.add(ModBlocks.DEEPSLATE_TITANIUM_ORE, block -> this.createOreDrop(block, ModItems.RAW_TITANIUM));
+        this.dropSelf(ModBlocks.TITANIUM_BLOCK);
+        this.dropSelf(ModBlocks.RAW_TITANIUM_BLOCK);
     }
 }
