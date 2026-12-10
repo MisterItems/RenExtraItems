@@ -31,6 +31,17 @@ public class RenExtraItems implements ModInitializer {
         BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(),
                 GenerationStep.Decoration.UNDERGROUND_ORES,
                 ModOrePlacements.ORE_PLATINUM_SMALL);
+
+        BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(),
+                GenerationStep.Decoration.UNDERGROUND_ORES,
+                ModOrePlacements.ORE_TIN_MIDDLE);
+        BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(),
+                GenerationStep.Decoration.UNDERGROUND_ORES,
+                ModOrePlacements.ORE_TIN_SMALL);
+
+        BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(),
+                GenerationStep.Decoration.UNDERGROUND_ORES,
+                ModOrePlacements.ORE_TITANIUM);
     }
 
     public static Identifier id(String path) {

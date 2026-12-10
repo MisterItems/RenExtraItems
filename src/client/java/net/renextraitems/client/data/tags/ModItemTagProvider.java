@@ -1,10 +1,10 @@
 package net.renextraitems.client.data.tags;
 
-import net.ModItemTags;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricTagsProvider;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.tags.ItemTags;
+import net.renextraitems.ModItemTags;
 import net.renextraitems.item.ModItemIds;
 
 import java.util.concurrent.CompletableFuture;
