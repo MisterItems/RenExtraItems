@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.Unique;
 import org.spongepowered.asm.mixin.injection.At;
 
 @Mixin(TridentItem.class)
-public class TridentItemMixin {
+public abstract class TridentItemMixin {
     @WrapOperation(method = "use", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/entity/player/Player;isInWaterOrRain()Z"))
     private boolean eruptionOnUse(Player player, Operation<Boolean> original, @Local(argsOnly = true, name = "hand") InteractionHand hand) {
         return hasEruption(player.getItemInHand(hand)) ? player.isInLava() : original.call(player);

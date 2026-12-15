@@ -21,14 +21,17 @@ public class ModEnchantmentTagProvider extends FabricTagsProvider<Enchantment> {
                 .add(
                         ModEnchantments.WITHERING,
                         ModEnchantments.RAZOR,
-//                        ModEnchantments.HADES,
-                        ModEnchantments.ERUPTION
+                        ModEnchantments.ERUPTION,
+                        ModEnchantments.BURIED_CURSE
 
                 );
 //        builder(EnchantmentTags.NON_TREASURE)
 //                .add(
-//                        ModEnchantments.POSEIDON
 //                );
+        builder(EnchantmentTags.CURSE)
+                .add(
+                        ModEnchantments.BURIED_CURSE
+                );
         builder(EnchantmentTags.DAMAGE_EXCLUSIVE)
                 .add(
                         ModEnchantments.RAZOR
@@ -36,6 +39,14 @@ public class ModEnchantmentTagProvider extends FabricTagsProvider<Enchantment> {
         builder(EnchantmentTags.RIPTIDE_EXCLUSIVE)
                 .add(
                         ModEnchantments.ERUPTION
+                );
+        builder(EnchantmentTags.ON_RANDOM_LOOT)
+                .add(
+                        ModEnchantments.BURIED_CURSE
+                );
+        builder(EnchantmentTags.ON_MOB_SPAWN_EQUIPMENT)
+                .add(
+                        ModEnchantments.BURIED_CURSE
                 );
     }
 }

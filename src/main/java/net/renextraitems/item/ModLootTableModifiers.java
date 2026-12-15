@@ -6,6 +6,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.util.random.WeightedList;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.enchantment.Enchantment;
+import net.minecraft.world.level.storage.loot.BuiltInLootTables;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.functions.SetEnchantmentsFunction;
@@ -21,9 +22,11 @@ public class ModLootTableModifiers {
                     .lookupOrThrow(Registries.ENCHANTMENT)
                     .getOrThrow(ModEnchantments.ERUPTION);
 
+            if (!BuiltInLootTables.NETHER_BRIDGE.equals(key)) return;
+
             tableBuilder.withPool(LootPool.lootPool()
                     .setRolls(ContextIntProviders.exactly(1))
-                    .when(LootItemRandomChanceCondition.randomChance(0.15F))
+                    .when(LootItemRandomChanceCondition.randomChance(0.75F))
                     .add(LootItem.lootTableItem(Items.ENCHANTED_BOOK)
                             .apply(new SetEnchantmentsFunction.Builder()
                                     .withEnchantment(eruption, ContextIntProviders.weighted(WeightedList.<Holder<ContextIntProvider>>builder()

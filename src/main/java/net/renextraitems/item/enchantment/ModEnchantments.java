@@ -19,6 +19,7 @@ import net.minecraft.world.item.enchantment.effects.AddValue;
 import net.minecraft.world.item.enchantment.effects.ApplyMobEffect;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.storage.loot.predicates.DamageSourceCondition;
+import net.renextraitems.ModItemTags;
 import net.renextraitems.RenExtraItems;
 
 import java.util.List;
@@ -26,10 +27,9 @@ import java.util.List;
 public class ModEnchantments {
     public static final ResourceKey<Enchantment> WITHERING = key("withering");
     public static final ResourceKey<Enchantment> RAZOR = key("razor");
-
-    public static final ResourceKey<Enchantment> POSEIDON = key("poseidon");
-    public static final ResourceKey<Enchantment> HADES = key("hades");
     public static final ResourceKey<Enchantment> ERUPTION = key("eruption");
+
+    public static final ResourceKey<Enchantment> BURIED_CURSE = key("buried_curse");
 
     public static void bootstrap(final BootstrapContext<Enchantment> context) {
         HolderGetter<DamageType> damageTypes = context.lookup(Registries.DAMAGE_TYPE);
@@ -108,6 +108,21 @@ public class ModEnchantments {
                         .withSpecialEffect(
                                 EnchantmentEffectComponents.TRIDENT_SOUND, List.of(SoundEvents.TRIDENT_RIPTIDE_1, SoundEvents.TRIDENT_RIPTIDE_2, SoundEvents.TRIDENT_RIPTIDE_3)
                         )
+        );
+        register(
+                context,
+                BURIED_CURSE,
+                Enchantment.enchantment(
+                        Enchantment.definition(
+                                items.getOrThrow(ModItemTags.MAINHAND_ENCHANTABLE),
+                                1,
+                                1,
+                                Enchantment.constantCost(99),
+                                Enchantment.constantCost(99),
+                                2,
+                                EquipmentSlotGroup.MAINHAND
+                        )
+                )
         );
     }
 

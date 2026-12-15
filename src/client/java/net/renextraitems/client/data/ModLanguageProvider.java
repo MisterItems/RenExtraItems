@@ -72,9 +72,8 @@ public class ModLanguageProvider extends FabricLanguageProvider {
 
         builder.add(enchantment(ModEnchantments.WITHERING), "Withering");
         builder.add(enchantment(ModEnchantments.RAZOR), "Razor");
-        builder.add(enchantment(ModEnchantments.POSEIDON), "Poseidon");
-        builder.add(enchantment(ModEnchantments.HADES), "Hades");
         builder.add(enchantment(ModEnchantments.ERUPTION), "Eruption");
+        builder.add(enchantment(ModEnchantments.BURIED_CURSE), "Curse of the Buried");
     }
 
     public static String enchantment(ResourceKey<Enchantment> key) {

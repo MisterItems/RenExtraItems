@@ -56,5 +56,13 @@ public class ModItemTagProvider extends FabricTagsProvider.ItemTagsProvider {
                 .add(
                         ModItemIds.PLATINUM_SPEAR
                 );
+
+        builder(ModItemTags.MAINHAND_ENCHANTABLE)
+                .addTag(ItemTags.SWORDS)
+                .addTag(ItemTags.PICKAXES)
+                .addTag(ItemTags.SHOVELS)
+                .addTag(ItemTags.HOES)
+                .addTag(ItemTags.AXES)
+                .addTag(ItemTags.SPEARS);
     }
 }
