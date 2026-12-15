@@ -10,6 +10,8 @@ import net.renextraitems.block.entity.ModBlockEntities;
 import net.renextraitems.entity.ModEntities;
 import net.renextraitems.item.ModCreativeModeTabs;
 import net.renextraitems.item.ModItems;
+import net.renextraitems.item.enchantment.ModEnchantmentEffects;
+import net.renextraitems.item.enchantment.RazorHandler;
 import net.renextraitems.worldgen.ModFeatureTypes;
 import net.renextraitems.worldgen.ModOrePlacements;
 
@@ -24,6 +26,8 @@ public class RenExtraItems implements ModInitializer {
         ModEntities.init();
         ModFeatureTypes.initAndRegister();
         ModCreativeModeTabs.init();
+        ModEnchantmentEffects.init();
+        RazorHandler.register();
 
         BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(),
                 GenerationStep.Decoration.UNDERGROUND_ORES,

@@ -3,9 +3,13 @@ package net.renextraitems.client.data;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricLanguageProvider;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.item.enchantment.Enchantment;
 import net.renextraitems.block.ModBlocks;
 import net.renextraitems.item.ModCreativeModeTabs;
 import net.renextraitems.item.ModItems;
+import net.renextraitems.item.enchantment.ModEnchantments;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -64,5 +68,14 @@ public class ModLanguageProvider extends FabricLanguageProvider {
         builder.add(ModItems.PLATINUM_SHIV, "Platinum Shiv");
         builder.add(ModItems.DIAMOND_SHIV, "Diamond Shiv");
         builder.add(ModItems.NETHERITE_SHIV, "Netherite Shiv");
+
+
+        builder.add(enchantment(ModEnchantments.WITHERING), "Withering");
+        builder.add(enchantment(ModEnchantments.RAZOR), "Razor");
+    }
+
+    public static String enchantment(ResourceKey<Enchantment> key) {
+        Identifier identifier = key.identifier();
+        return "enchantment." + identifier.getNamespace() + "." + identifier.getPath();
     }
 }

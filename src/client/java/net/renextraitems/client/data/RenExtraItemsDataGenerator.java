@@ -8,6 +8,7 @@ import net.renextraitems.client.data.tags.ModBlockTagProvider;
 import net.renextraitems.client.data.tags.ModDamageTypeTagProvider;
 import net.renextraitems.client.data.tags.ModEnchantmentTagProvider;
 import net.renextraitems.client.data.tags.ModItemTagProvider;
+import net.renextraitems.item.enchantment.ModEnchantments;
 import net.renextraitems.worldgen.ModBiomes;
 import net.renextraitems.worldgen.ModFeatures;
 import net.renextraitems.worldgen.ModPlacements;
@@ -40,5 +41,6 @@ public class RenExtraItemsDataGenerator implements DataGeneratorEntrypoint {
         builder.add(Registries.FEATURE, ModFeatures::bootstrap);
         builder.add(Registries.PLACED_FEATURE, ModPlacements::bootstrap);
         builder.add(Registries.STRUCTURE, ModStructures::bootstrap);
+        builder.add(Registries.ENCHANTMENT, ModEnchantments::bootstrap);
     }
 }
