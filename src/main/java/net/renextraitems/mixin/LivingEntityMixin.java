@@ -37,7 +37,7 @@ public abstract class LivingEntityMixin extends Entity {
     }
 
     @Inject(method = "hurtServer", at = @At(value = "INVOKE:FIRST", target = "Lnet/minecraft/world/entity/LivingEntity;setLastDamageSource(Lnet/minecraft/world/damagesource/DamageSource;)V"))
-    private void hurtServerMixin(ServerLevel level, DamageSource source, float damage, CallbackInfoReturnable<Boolean> cir) {
+    private void hurtServerBuriedApplyInject(ServerLevel level, DamageSource source, float damage, CallbackInfoReturnable<Boolean> cir) {
         Entity entity = source.getEntity();
         if (entity instanceof LivingEntity livingEntity) {
             if (EnchantmentHelper.getEnchantmentLevel(
@@ -61,7 +61,7 @@ public abstract class LivingEntityMixin extends Entity {
     }
 
     @WrapOperation(method = "hurtServer", at = @At(value = "INVOKE:FIRST", target = "Lnet/minecraft/world/entity/LivingEntity;dealDefaultKnockback(Lnet/minecraft/world/damagesource/DamageSource;FZ)V"))
-    private void hurtServerMixin2(LivingEntity instance, DamageSource source, float damage, boolean blocked, Operation<Void> original) {
+    private void hurtServerBuriedKnockbackWrap(LivingEntity instance, DamageSource source, float damage, boolean blocked, Operation<Void> original) {
         Entity entity = source.getEntity();
         if (entity instanceof LivingEntity livingEntity) {
             if (EnchantmentHelper.getEnchantmentLevel(

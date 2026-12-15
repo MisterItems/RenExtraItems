@@ -25,7 +25,7 @@ public abstract class PlayerMixin extends Avatar {
     }
 
     @WrapOperation(method = "attack", at = @At(value = "INVOKE:FIRST", target = "Lnet/minecraft/world/entity/player/Player;causeExtraKnockback(Lnet/minecraft/world/entity/Entity;FLnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/damagesource/DamageSource;FZ)V"))
-    private void mthdaeo(Player instance, Entity entity, float knockbackAmount, Vec3 oldMovement, DamageSource damageSource, float damage, boolean comesFromEffect, Operation<Void> original) {
+    private void attackBuriedWrap(Player instance, Entity entity, float knockbackAmount, Vec3 oldMovement, DamageSource damageSource, float damage, boolean comesFromEffect, Operation<Void> original) {
         if (entity instanceof LivingEntity livingEntity) {
             if (EnchantmentHelper.getEnchantmentLevel(
                     level().registryAccess().lookupOrThrow(Registries.ENCHANTMENT).getOrThrow(ModEnchantments.BURIED_CURSE),
