@@ -20,11 +20,22 @@ public class ModEnchantmentTagProvider extends FabricTagsProvider<Enchantment> {
         builder(EnchantmentTags.TREASURE)
                 .add(
                         ModEnchantments.WITHERING,
-                        ModEnchantments.RAZOR
+                        ModEnchantments.RAZOR,
+//                        ModEnchantments.HADES,
+                        ModEnchantments.ERUPTION
+
                 );
+//        builder(EnchantmentTags.NON_TREASURE)
+//                .add(
+//                        ModEnchantments.POSEIDON
+//                );
         builder(EnchantmentTags.DAMAGE_EXCLUSIVE)
                 .add(
                         ModEnchantments.RAZOR
+                );
+        builder(EnchantmentTags.RIPTIDE_EXCLUSIVE)
+                .add(
+                        ModEnchantments.ERUPTION
                 );
     }
 }

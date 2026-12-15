@@ -20,14 +20,13 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class RazorHandler {
-
     private static final int DELAY_TICKS = 20;
     private static final List<PendingCut> PENDING = new ArrayList<>();
 
     private record PendingCut(LivingEntity target, float damage, int fireAt) {
     }
 
-    public static void register() {
+    public static void init() {
         ServerLivingEntityEvents.AFTER_DAMAGE.register(RazorHandler::onDamage);
         ServerTickEvents.END_SERVER_TICK.register(RazorHandler::onTick);
         ServerLifecycleEvents.SERVER_STOPPED.register(server -> PENDING.clear());
@@ -35,7 +34,6 @@ public class RazorHandler {
 
     private static void onDamage(LivingEntity target, DamageSource source,
                                  float baseDamage, float damageTaken, boolean blocked) {
-        // Melee attacks only. This also stops the razor damage re-triggering itself
         if (!(source.is(DamageTypes.PLAYER_ATTACK) || source.is(DamageTypes.MACE_SMASH) && !source.is(DamageTypes.MOB_ATTACK))) return;
         if (blocked || damageTaken <= 0) return;
         if (!(target.level() instanceof ServerLevel level)) return;
@@ -48,7 +46,7 @@ public class RazorHandler {
             if (razorLevel == null) continue;
 
             float razorDamage = baseDamage * (razorLevel.calculate(entry.getIntValue()) / 3);
-            System.out.println("base damage: " + baseDamage + " ||| razor damage: " + razorDamage);
+//            System.out.println("base damage: " + baseDamage + " ||| razor damage: " + razorDamage);
             PENDING.add(new PendingCut(target, razorDamage, level.getServer().getTickCount() + DELAY_TICKS));
             playHitEffects(level, target, SoundEvents.ILLUSIONER_PREPARE_BLINDNESS, 1.0F, 1.5F);
         }
@@ -66,7 +64,6 @@ public class RazorHandler {
 
             playRazorEffects(level, target, SoundEvents.WARDEN_ATTACK_IMPACT, 1.0F, 1.5F);
 
-            // Without this, a second sword hit just before the cut would swallow its damage
             int cooldown = target.damageCooldownTime;
             target.damageCooldownTime = 0;
             target.hurtServer(level, level.damageSources().magic(), cut.damage());
@@ -78,7 +75,7 @@ public class RazorHandler {
         level.sendParticles(
                 ParticleTypes.END_ROD,
                 target.getX(), target.getY(0.5), target.getZ(),
-                20, 0.3, 0.4, 0.3, 0
+                8, 0.3, 0.4, 0.3, 0
         );
         level.playSound(null, target.getX(), target.getY(), target.getZ(),
                 sound, SoundSource.PLAYERS, volume, pitch);
@@ -94,12 +91,6 @@ public class RazorHandler {
                 target.getX(), target.getY(0.5), target.getZ(),
                 20, 0.3, 0.4, 0.3, 0.1F
         );
-//        level.sendParticles(
-//                new DustParticleOptions(0xFFFFFF, 1.0F), // colour, scale
-//                target.getX(), target.getY(0.5), target.getZ(),
-//                20,               // number of particles
-//                0.3, 0.4, 0.3,    // spread on x, y, z
-//                0);
         level.playSound(null, target.getX(), target.getY(), target.getZ(),
                 sound, SoundSource.PLAYERS, volume, pitch);
     }

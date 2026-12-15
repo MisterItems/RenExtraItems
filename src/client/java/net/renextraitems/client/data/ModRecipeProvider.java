@@ -4,16 +4,24 @@ import com.google.common.collect.ImmutableList;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.fabricmc.fabric.api.datagen.v1.provider.FabricRecipeProvider;
 import net.minecraft.advancements.Advancement;
+import net.minecraft.core.HolderGetter;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.core.component.DataComponentPatch;
+import net.minecraft.core.component.DataComponents;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.data.recipes.RecipeCategory;
 import net.minecraft.data.recipes.RecipeProvider;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.tags.ItemTags;
+import net.minecraft.world.item.ItemStackTemplate;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CookingBookCategory;
 import net.minecraft.world.item.crafting.Recipe;
+import net.minecraft.world.item.enchantment.Enchantment;
+import net.minecraft.world.item.enchantment.ItemEnchantments;
 import net.minecraft.world.level.ItemLike;
 import net.renextraitems.item.ModItems;
+import net.renextraitems.item.enchantment.ModEnchantments;
 import org.jspecify.annotations.NonNull;
 
 import java.util.concurrent.CompletableFuture;
@@ -75,8 +83,22 @@ public class ModRecipeProvider extends FabricRecipeProvider {
 
                 platinumToolRecipes();
                 shivRecipes();
+                enchantingBookRecipes();
 
 
+            }
+
+            private void enchantingBookRecipes() {
+                HolderGetter<Enchantment> enchantments = this.output.lookup(Registries.ENCHANTMENT);
+                ItemEnchantments.Mutable stored = new ItemEnchantments.Mutable(ItemEnchantments.EMPTY);
+                stored.set(enchantments.getOrThrow(ModEnchantments.WITHERING), 1); // level I
+                ItemStackTemplate witheringBook = new ItemStackTemplate(
+                        Items.ENCHANTED_BOOK,
+                        DataComponentPatch.builder()
+                                .set(DataComponents.STORED_ENCHANTMENTS, stored.toImmutable())
+                                .build()
+                );
+                this.shapeless(RecipeCategory.MISC, witheringBook).requires(Items.WITHER_ROSE, 3).requires(Items.BOOK).unlockedBy("has_wither_rose", this.has(Items.WITHER_ROSE)).save(this.output);
             }
 
             private void shivRecipes() {

@@ -1,12 +1,17 @@
 package net.renextraitems.item;
 
 import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+import net.minecraft.core.HolderLookup;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.enchantment.Enchantment;
+import net.minecraft.world.item.enchantment.EnchantmentHelper;
+import net.minecraft.world.item.enchantment.EnchantmentInstance;
 import net.renextraitems.RenExtraItems;
 
 public class ModCreativeModeTabs {
@@ -42,9 +47,9 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.TITANIUM_BLOCK);
 
                         output.accept(ModItems.PLATINUM_SWORD);
+                        output.accept(ModItems.PLATINUM_SHOVEL);
                         output.accept(ModItems.PLATINUM_PICKAXE);
                         output.accept(ModItems.PLATINUM_AXE);
-                        output.accept(ModItems.PLATINUM_SHOVEL);
                         output.accept(ModItems.PLATINUM_HOE);
                         output.accept(ModItems.PLATINUM_SPEAR);
 
@@ -56,10 +61,23 @@ public class ModCreativeModeTabs {
                         output.accept(ModItems.PLATINUM_SHIV);
                         output.accept(ModItems.DIAMOND_SHIV);
                         output.accept(ModItems.NETHERITE_SHIV);
+
+                        context.holders().lookup(Registries.ENCHANTMENT).ifPresent(enchantments -> {
+                            generateEnchantmentBookTypesOnlyMaxLevel(output, enchantments, CreativeModeTab.TabVisibility.PARENT_TAB_ONLY);
+                        });
                     })
                     .build()
 
     );
+
+    private static void generateEnchantmentBookTypesOnlyMaxLevel(
+            final CreativeModeTab.Output output, final HolderLookup<Enchantment> enchantments, final CreativeModeTab.TabVisibility tabVisibility
+    ) {
+        enchantments.listElements()
+                .filter(reference -> reference.key().identifier().getNamespace().equals(RenExtraItems.MOD_ID))
+                .map(enchantment -> EnchantmentHelper.createBook(new EnchantmentInstance(enchantment, enchantment.value().getMaxLevel())))
+                .forEach(stack -> output.accept(stack, tabVisibility));
+    }
 
     public static CreativeModeTab register(ResourceKey<CreativeModeTab> key, CreativeModeTab tab) {
         return Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, key, tab);
