@@ -73,6 +73,7 @@ public class ModLanguageProvider extends FabricLanguageProvider {
         builder.add(enchantment(ModEnchantments.WITHERING), "Withering");
         builder.add(enchantment(ModEnchantments.RAZOR), "Razor");
         builder.add(enchantment(ModEnchantments.ERUPTION), "Eruption");
+        builder.add(enchantment(ModEnchantments.NATURAL_MENDING), "Natural Mending");
         builder.add(enchantment(ModEnchantments.BURIED_CURSE), "Curse of the Buried");
     }
 

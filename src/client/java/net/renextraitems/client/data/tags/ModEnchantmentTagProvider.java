@@ -22,6 +22,7 @@ public class ModEnchantmentTagProvider extends FabricTagsProvider<Enchantment> {
                         ModEnchantments.WITHERING,
                         ModEnchantments.RAZOR,
                         ModEnchantments.ERUPTION,
+                        ModEnchantments.NATURAL_MENDING,
                         ModEnchantments.BURIED_CURSE
 
                 );
@@ -32,6 +33,7 @@ public class ModEnchantmentTagProvider extends FabricTagsProvider<Enchantment> {
                 .add(
                         ModEnchantments.BURIED_CURSE
                 );
+
         builder(EnchantmentTags.DAMAGE_EXCLUSIVE)
                 .add(
                         ModEnchantments.RAZOR

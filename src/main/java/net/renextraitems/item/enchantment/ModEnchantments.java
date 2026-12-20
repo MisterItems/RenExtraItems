@@ -28,6 +28,7 @@ public class ModEnchantments {
     public static final ResourceKey<Enchantment> WITHERING = key("withering");
     public static final ResourceKey<Enchantment> RAZOR = key("razor");
     public static final ResourceKey<Enchantment> ERUPTION = key("eruption");
+    public static final ResourceKey<Enchantment> NATURAL_MENDING = key("natural_mending");
 
     public static final ResourceKey<Enchantment> BURIED_CURSE = key("buried_curse");
 
@@ -123,6 +124,23 @@ public class ModEnchantments {
                                 EquipmentSlotGroup.MAINHAND
                         )
                 )
+        );
+        register(
+                context,
+                NATURAL_MENDING,
+                Enchantment.enchantment(
+                                Enchantment.definition(
+                                        items.getOrThrow(ItemTags.DURABILITY_ENCHANTABLE),
+                                        1,
+                                        1,
+                                        Enchantment.constantCost(99),
+                                        Enchantment.constantCost(99),
+                                        3,
+                                        EquipmentSlotGroup.ANY
+                                )
+                        )
+                        .exclusiveWith(HolderSet.direct(enchantments.getOrThrow(Enchantments.MENDING)))
+
         );
     }
 
